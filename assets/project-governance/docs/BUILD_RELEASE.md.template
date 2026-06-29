@@ -1,0 +1,37 @@
+# Build And Release
+
+Define how test and production packages are built, configured, stored, verified, and delivered.
+
+## Environment Matrix
+
+| Target | Build command | Config source | Artifact directory | Deploy destination |
+| --- | --- | --- | --- | --- |
+| test | `TODO` | `TODO` | `artifacts/test/<version>-<short-sha>/` | `TODO` |
+| production | `TODO` | `TODO` | `artifacts/production/<version>-<short-sha>/` | `TODO` |
+
+## Configuration Rules
+
+- Keep test and production config sources separate.
+- Commit example files only, such as `.env.test.example` and `.env.production.example`.
+- Keep real secrets in the approved secret manager or local untracked files.
+- Document precedence between defaults, files, environment variables, and secret injection.
+- Never copy test endpoints, credentials, feature flags, or mock settings into a production package.
+
+## Artifact Rules
+
+- Keep test and production outputs in separate directories.
+- Default package name: `<project>-<version>-<environment>-<short-sha>.<ext>`.
+- Include source commit, build time, target, and config source in `BUILD_INFO.txt` when supported.
+- Generate a checksum for production packages when practical.
+- Do not commit generated packages unless the project explicitly requires it.
+
+## Build Gate
+
+Before packaging, record the target, command, config source, output path, branch, commit, and working-tree state. Run the project checks required for that target.
+
+For production, also confirm:
+
+- the production target was explicitly requested;
+- required checks passed;
+- no local secrets, test config, debug files, or temporary instrumentation are included;
+- publishing or deployment has separate user authorization.

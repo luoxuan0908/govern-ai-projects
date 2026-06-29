@@ -1,0 +1,44 @@
+# AI Learnings
+
+Project-specific memory for repeatable mistakes, confirmed pitfalls, and executable prevention rules. Read relevant entries before non-trivial changes. Do not use this file as a daily log.
+
+## Levels
+
+- `WARNING`: useful context for a credible one-off risk
+- `CHECKLIST`: a repeated mistake that requires a verification step
+- `HARD_RULE`: a dangerous repeated mistake that must not recur
+
+## Entry Template
+
+### L-0001: TODO short title
+
+Level: WARNING | CHECKLIST | HARD_RULE  
+Tags: TODO  
+Created: YYYY-MM-DD  
+Updated: YYYY-MM-DD
+
+#### Context
+
+TODO
+
+#### Mistake
+
+TODO
+
+#### Root Cause
+
+TODO: Separate confirmed evidence from inference.
+
+#### Prevention Rule
+
+TODO: Write an action the next agent can execute.
+
+#### Verification
+
+```bash
+TODO
+```
+
+#### Related Files
+
+- `TODO`

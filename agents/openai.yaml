@@ -1,0 +1,4 @@
+interface:
+  display_name: "Govern AI Projects"
+  short_description: "Govern AI coding, Git workflows, and safe releases"
+  default_prompt: "Use $govern-ai-projects to keep this repository bounded, verifiable, and safe to release."

@@ -1,0 +1,28 @@
+# Git Workflow
+
+## Before Editing
+
+```bash
+git status --short
+git branch --show-current
+```
+
+- Preserve unrelated user changes.
+- Use one branch or worktree per substantial task when practical.
+- Do not silently initialize Git, commit, amend, rebase, reset, clean, or push.
+
+## Review And Commit
+
+```bash
+git diff --check
+git diff
+git status --short
+```
+
+Keep commits small and coherent. Suggested prefixes: `feat`, `fix`, `test`, `docs`, `refactor`, and `chore`.
+
+Do not commit local secrets, temporary debug files, reports, logs, or generated packages unless the repository explicitly versions them.
+
+## Recovery
+
+Prefer non-destructive inspection. Preview untracked cleanup with `git clean -n` only. Use destructive Git commands only with explicit user authorization and after identifying which changes would be lost.

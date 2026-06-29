@@ -1,0 +1,22 @@
+# Debug And Temporary File Policy
+
+Temporary artifacts are allowed only when they directly help the current task.
+
+## Approved Locations
+
+- `debug/`: reproductions and investigation scripts
+- `tmp/`: disposable local outputs
+- `scratch/`: short-lived experiments
+- `reports/`: generated local analysis
+
+Do not place temporary files in the repository root, production source, tests, docs, config, or deployment directories unless they are intentional deliverables.
+
+## Completion Gate
+
+Before finishing:
+
+1. Remove artifacts that are no longer needed.
+2. List retained artifacts and explain why they remain.
+3. Confirm temporary files are not staged.
+4. Review production code for temporary logging, mock switches, test URLs, disabled checks, or debug-only behavior.
+5. Do not commit logs, screenshots, dumps, backups, or one-off scripts unless requested.

@@ -1,0 +1,51 @@
+# AI Task Report
+
+Use this structure for non-trivial coding work.
+
+## Summary
+
+- What changed:
+- Why:
+
+## Files Changed
+
+- `path`: reason
+
+## Verification
+
+- Command:
+- Result:
+- Not run and reason:
+
+## Git
+
+- Branch:
+- Working tree:
+- Suggested commit message:
+
+## Temporary Files
+
+- Created:
+- Removed:
+- Remaining and reason:
+
+## Build And Release
+
+- Target:
+- Config source:
+- Artifact path:
+- Checksum / build info:
+
+## Applied Learnings
+
+- Relevant lesson IDs:
+- Rules applied:
+
+## New Learning Candidate
+
+- Repeatable mistake discovered: Yes / No
+- Proposed entry:
+
+## Risks And Follow-Up
+
+- TODO

@@ -1,0 +1,26 @@
+# Project Agent Rules
+
+## Required Context
+
+Before non-trivial changes, read:
+
+- `docs/PROJECT.md`
+- `docs/GIT_WORKFLOW.md`
+- `docs/DEBUG_POLICY.md`
+- relevant entries in `docs/AI_LEARNINGS.md`
+- `docs/BUILD_RELEASE.md` for build, package, or release work
+
+## Working Rules
+
+- Run `git status --short` before editing.
+- Preserve existing user changes.
+- Keep changes limited to the requested scope.
+- Use the commands documented in `docs/PROJECT.md`.
+- Do not add dependencies, change public contracts, or modify deployment behavior without explicit need.
+- Keep debug and temporary files in approved locations only.
+- Never put real secrets in the repository.
+- Keep test and production configuration and artifacts separate.
+
+## Completion
+
+A task is complete only when the requested behavior is implemented, relevant checks are reported, the diff is reviewed, temporary files are cleaned, and risks are stated. Use `docs/AI_TASK_REPORT.md` for non-trivial work.

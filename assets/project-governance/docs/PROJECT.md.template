@@ -1,0 +1,36 @@
+# Project Reference
+
+## Purpose
+
+TODO: Describe the product and primary users.
+
+## Architecture And Boundaries
+
+TODO: Record major modules, ownership boundaries, and protected areas.
+
+## Repository Layout
+
+| Path | Purpose | Safe change conditions |
+| --- | --- | --- |
+| `TODO` | `TODO` | `TODO` |
+
+## Local Commands
+
+```bash
+# install
+TODO
+
+# run
+TODO
+
+# lint / typecheck / test / build
+TODO
+```
+
+## External Dependencies
+
+TODO: Databases, queues, storage, third-party APIs, and required local services.
+
+## Project-Specific Constraints
+
+- TODO
